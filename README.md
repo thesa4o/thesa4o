@@ -1,13 +1,31 @@
-Murad Zülfüqarov
-CS student in Germany. Interested in security, currently building stuff and getting certified.
+# Murad Zülfüqarov
 
-Projects:
-Movie Review & Rating App — Android app with a large film catalog, user ratings and reviews. Built in Java with Android Studio.
-KI-gestützter Funktionsvalidator — Python tool that runs automated tests on mathematical functions and returns a pass rate across multiple inputs. Uses AI integration for validation logic.
-AI Video Checker — Prototype that analyzes videos for potential manipulation: physics anomalies, audio sync issues, and cross-references content against online sources for misinformation. Built in Google AI Studio. Reached ~81% detection accuracy in testing.
+Infotronic Systems Engineering student in Germany. Interested in cybersecurity, 
+currently building projects and getting certified.
 
-Currently:
-Working through CompTIA Security+ (SY0-701) and TryHackMe on the side.
+## Projects
 
-Stack:
-Python · Java · SQL · Git · Linux · Android Studio · AI tools
+**CVE Research Agent** — Agentic AI tool that fetches real vulnerability data (CVEs) 
+from the National Vulnerability Database and analyzes them automatically via LLM. 
+Returns prioritized findings and plain-English summaries.
+Stack: Python · Groq API · LLaMA 3.3 70B · NVD API
+
+**KI-gestützter Funktionsvalidator** — Python tool that automatically generates 
+assert-based test cases for functions via LLM API, executes them dynamically, 
+and returns a correctness verdict with confidence score.
+Stack: Python · HuggingFace Inference API
+
+**AI Video Checker** — Prototype that analyzes videos for potential AI manipulation: 
+physics anomalies, audio sync issues, and cross-references content against online 
+sources. Reached ~81% detection accuracy in testing.
+Stack: Python · Google AI Studio
+
+**Movie Review & Rating App** — Android app with film catalog, user ratings and 
+reviews. Group project (4 people), responsible for frontend development.
+Stack: Kotlin · Android Studio
+
+## Currently
+Working through CompTIA Security+ (SY0-701) and TryHackMe labs on the side.
+
+## Stack
+Python · Java · Kotlin · SQL · Git · Linux · Android Studio · LLM APIs
