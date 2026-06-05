@@ -1,7 +1,6 @@
 # Murad Zülfüqarov
 
-Infotronic Systems Engineering student in Germany. Interested in cybersecurity, 
-currently building projects and getting certified.
+Infotronic Systems Engineering student in Germany. 
 
 ## Projects
 
@@ -24,8 +23,6 @@ Stack: Python · Google AI Studio
 reviews. Group project (4 people), responsible for frontend development.
 Stack: Kotlin · Android Studio
 
-## Currently
-Working through CompTIA Security+ (SY0-701) and TryHackMe labs on the side.
 
 ## Stack
 Python · Java · Kotlin · SQL · Git · Linux · Android Studio · LLM APIs
